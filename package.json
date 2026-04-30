@@ -43,6 +43,10 @@
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
+  "devDependencies": {
+    "@release-it/conventional-changelog": "^10.0.1",
+    "release-it": "^19.0.4"
+  },
   "packageManager": "yarn@4.11.0",
   "prettier": {
     "quoteProps": "consistent",
