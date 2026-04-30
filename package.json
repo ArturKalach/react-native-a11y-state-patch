@@ -1,6 +1,6 @@
 {
   "name": "react-native-a11y-state-patch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Native iOS patch that fixes stale VoiceOver announcements for React Native checkboxes, toggles, and radio buttons. Zero config — installs automatically.",
   "files": [
     "ios",
